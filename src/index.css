@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{@apply bg-obsidian text-white font-body leading-relaxed}
+h1,h2,h3{@apply font-display}
+a:focus-visible,button:focus-visible{outline:2px solid #3D7BFF;outline-offset:3px}
+.glass{@apply bg-white/5 backdrop-blur border border-white/10}
+.orbit{transform-origin:200px 250px;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit{animation:none}}
