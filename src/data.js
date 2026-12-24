@@ -30,4 +30,5 @@ export const certificates=[
 ['sensors','IEEE Sensors@25 appreciation'],
 ['gdg','GDG on Campus achievement, October 2026'],
 ['linefollower','Line Follower Bootcamp appreciation, August 2026'],
-['cyber','Cybersecurity Workshop organizer']]
+['cyber','Cybersecurity Workshop organizer'],
+['coursefair','3rd Course Project Fair – Third Place, Innovation University, 22 December 2026']]
