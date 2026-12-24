@@ -31,5 +31,6 @@ export const certificates=[
 ['gdg','GDG on Campus achievement, October 2026'],
 ['linefollower','Line Follower Bootcamp appreciation, August 2026'],
 ['cyber','Cybersecurity Workshop organizer'],
-['coursefair','3rd Course Project Fair – Third Place, Innovation University, 22 December 2026']
+['coursefair','3rd Course Project Fair – Third Place, Innovation University, 22 December 2026'],
+['gdg-vibe-coding','Vibe Coding with Google AI Tools – Certificate of Appreciation, GDG Innovation University']
 ]
