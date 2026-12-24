@@ -32,4 +32,4 @@ export const certificates=[
 ['linefollower','Line Follower Bootcamp appreciation, August 2026'],
 ['cyber','Cybersecurity Workshop organizer'],
 ['coursefair','3rd Course Project Fair – Third Place, Innovation University, 22 December 2026'],
-['gdgvibe','Vibe Coding with Google AI Tools – Certificate of Appreciation, GDG Innovation University']]
+['gdg-vibe-coding','Vibe Coding with Google AI Tools – Certificate of Appreciation, GDG Innovation University']]
